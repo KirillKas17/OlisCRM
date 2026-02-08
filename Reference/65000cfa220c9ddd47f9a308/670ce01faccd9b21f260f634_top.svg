@@ -1,0 +1,30 @@
+<svg width="1440" height="31" viewBox="0 0 1440 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect y="16" width="154" height="15" fill="#C4FF55"/>
+<rect x="226" y="16" width="270" height="15" fill="#C4FF55"/>
+<rect x="653" y="16" width="129" height="15" fill="#C4FF55"/>
+<rect x="907" y="16" width="104" height="15" fill="#C4FF55"/>
+<rect x="1114" y="16" width="79" height="15" fill="#C4FF55"/>
+<rect x="1272" y="16" width="54" height="15" fill="#C4FF55"/>
+<rect x="1378" y="16" width="31" height="15" fill="#C4FF55"/>
+<rect width="192" height="16" transform="matrix(-1 0 0 1 258 0)" fill="#93FCF7"/>
+<rect width="290" height="16" transform="matrix(-1 0 0 1 653 0)" fill="#93FCF7"/>
+<rect width="188" height="16" transform="matrix(-1 0 0 1 907 0)" fill="#93FCF7"/>
+<rect width="152" height="16" transform="matrix(-1 0 0 1 1114 0)" fill="#93FCF7"/>
+<rect width="118" height="16" transform="matrix(-1 0 0 1 1272 0)" fill="#93FCF7"/>
+<rect width="79" height="16" transform="matrix(-1 0 0 1 1378 0)" fill="#93FCF7"/>
+<rect width="46" height="16" transform="matrix(-1 0 0 1 1440 0)" fill="#93FCF7"/>
+<rect x="129" y="16" width="129" height="16" transform="rotate(180 129 16)" fill="black"/>
+<rect x="457" y="16" width="199" height="16" transform="rotate(180 457 16)" fill="black"/>
+<rect x="782" y="16" width="129" height="16" transform="rotate(180 782 16)" fill="black"/>
+<rect x="1011" y="16" width="104" height="16" transform="rotate(180 1011 16)" fill="black"/>
+<rect x="1193" y="16" width="79" height="16" transform="rotate(180 1193 16)" fill="black"/>
+<rect x="1326" y="16" width="54" height="16" transform="rotate(180 1326 16)" fill="black"/>
+<rect x="1409" y="16" width="31" height="16" transform="rotate(180 1409 16)" fill="black"/>
+<rect x="258" y="31" width="129" height="16" transform="rotate(180 258 31)" fill="black"/>
+<rect x="653" y="31" width="196" height="16" transform="rotate(180 653 31)" fill="black"/>
+<rect x="907" y="31" width="125" height="16" transform="rotate(180 907 31)" fill="black"/>
+<rect x="1114" y="31" width="103" height="16" transform="rotate(180 1114 31)" fill="black"/>
+<rect x="1272" y="31" width="79" height="16" transform="rotate(180 1272 31)" fill="black"/>
+<rect x="1378" y="31" width="52" height="16" transform="rotate(180 1378 31)" fill="black"/>
+<rect x="1440" y="31" width="31" height="16" transform="rotate(180 1440 31)" fill="black"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg width="1440" height="156" viewBox="0 0 1440 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="147" y="115" width="176" height="41" fill="#C4FF55"/>
+<rect x="323" y="82" width="182" height="33" fill="#C4FF55"/>
+<rect width="97" height="23" transform="matrix(-1 0 0 1 600 21)" fill="black"/>
+<rect width="97" height="45" transform="matrix(1 0 0 -1 595 82)" fill="black"/>
+<rect x="505" y="115" width="114" height="25" fill="black"/>
+<rect width="61" height="23" transform="matrix(-1 0 0 1 503 44)" fill="black"/>
+<rect width="61" height="22" transform="matrix(1 0 0 -1 692 37)" fill="#93FCF7"/>
+<rect x="391" y="140" width="114" height="16" fill="black"/>
+<rect width="60" height="15" transform="matrix(-1 0 0 1 563 67)" fill="black"/>
+<rect width="60" height="15" transform="matrix(1 0 0 -1 632 15)" fill="black"/>
+<rect x="619" y="140" width="114" height="16" fill="black"/>
+<rect width="61" height="15" transform="matrix(-1 0 0 1 442 67)" fill="black"/>
+<rect width="61" height="15" transform="matrix(1 0 0 -1 753 15)" fill="black"/>
+<rect x="733" y="128" width="162" height="12" fill="black"/>
+<rect width="86" height="11" transform="matrix(-1 0 0 1 381 56)" fill="black"/>
+<rect width="86" height="10" transform="matrix(1 0 0 -1 814 25)" fill="black"/>
+<rect x="619" y="82" width="276" height="33" fill="#C4FF55"/>
+<rect width="147" height="23" transform="matrix(-1 0 0 1 442 21)" fill="#C4FF55"/>
+<rect width="147" height="23" transform="matrix(1 0 0 -1 753 60)" fill="black"/>
+<rect x="895" y="111" width="276" height="45" fill="#93FCF7"/>
+<rect width="148" height="41" transform="matrix(-1 0 0 1 295 41)" fill="#93FCF7"/>
+<rect width="148" height="41" transform="matrix(-1 0 0 1 147 74)" fill="black"/>
+<rect width="148" height="40" transform="matrix(1 0 0 -1 900 40)" fill="black"/>
+<rect width="270" height="40" transform="matrix(1 0 0 -1 1170 40)" fill="#93FCF7"/>
+<rect x="1171" y="82" width="276" height="28" fill="black"/>
+<rect width="147" height="41" transform="matrix(-1 0 0 1 147 0)" fill="black"/>
+<rect width="123" height="42" transform="matrix(1 0 0 -1 1048 82)" fill="black"/>
+</svg>
